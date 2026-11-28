@@ -49,7 +49,7 @@ def note_y(midi):
     # Diatonic steps above E4: E4=0, F4=1, G4=2, A4=3, B4=4, C5=5, D5=6,
     # E5=7, F5=8, G5=9, A5=10. Map MIDI -> diatonic index.
     diatonic = {64: 0, 65: 1, 67: 2, 69: 3, 71: 4, 72: 5, 74: 6,
-                76: 7, 77: 8, 79: 9, 81: 10, 62: -2}
+                76: 7, 77: 8, 79: 9, 81: 10, 62: -1}
     return STAFF_LINES[4] - diatonic[midi] * (LINE_GAP // 2)
 
 # -------------------------------------------------------------- fonts -----
